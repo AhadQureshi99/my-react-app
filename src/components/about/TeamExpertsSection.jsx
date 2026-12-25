@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 const TeamExpertsSection = () => {
   const teamMembers = [
     { name: "Hammad", position: "CEO", image: "/5.png" },
-    { name: "Shehzad Ahmed", position: "COO", image: "/8.png" },
     { name: "Abdul Rafay", position: "Project Manager", image: "/6.png" },
     { name: "Um E Habiba", position: "Hr Manager", image: "/7.png" },
     { name: "Azhar Usama", position: "AI Engineer", image: "/9.png" },
@@ -28,7 +27,7 @@ const TeamExpertsSection = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6"
+          className="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto"
         >
           {teamMembers.map((member, index) => (
             <motion.div
